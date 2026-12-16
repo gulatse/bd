@@ -1,6 +1,6 @@
 {
   "domain": "cloudnproxy.n.shifen.com",
-  "generated_at": "2026-12-16T16:44:37.019681+08:00",
+  "generated_at": "2026-12-17T05:16:57.000320+08:00",
   "dns_total": 125,
   "dns_ok": 28,
   "unique_a_records": 14,
@@ -882,7 +882,7 @@
         "36.155.169.188"
       ],
       "cname": "cloudnproxy.n.shifen.com.",
-      "ms": 215,
+      "ms": 255,
       "error": ""
     },
     {
@@ -893,7 +893,7 @@
         "110.242.70.69"
       ],
       "cname": "cloudnproxy.n.shifen.com.",
-      "ms": 240,
+      "ms": 277,
       "error": ""
     },
     {
@@ -916,7 +916,7 @@
         "36.155.169.188"
       ],
       "cname": "cloudnproxy.n.shifen.com.",
-      "ms": 1005,
+      "ms": 269,
       "error": ""
     },
     {
@@ -939,7 +939,7 @@
         "36.155.169.188"
       ],
       "cname": "cloudnproxy.n.shifen.com.",
-      "ms": 227,
+      "ms": 270,
       "error": ""
     },
     {
@@ -970,7 +970,7 @@
         "36.155.169.188"
       ],
       "cname": "cloudnproxy.n.shifen.com.",
-      "ms": 529,
+      "ms": 495,
       "error": ""
     },
     {
@@ -1001,7 +1001,7 @@
         "36.155.169.188"
       ],
       "cname": "cloudnproxy.n.shifen.com.",
-      "ms": 196,
+      "ms": 237,
       "error": ""
     },
     {
@@ -1009,7 +1009,7 @@
       "ok": false,
       "ips": [],
       "cname": "",
-      "ms": 3102,
+      "ms": 3103,
       "error": "超时"
     },
     {
@@ -1032,7 +1032,7 @@
         "36.155.169.188"
       ],
       "cname": "cloudnproxy.n.shifen.com.",
-      "ms": 476,
+      "ms": 529,
       "error": ""
     },
     {
@@ -1048,7 +1048,7 @@
       "ok": false,
       "ips": [],
       "cname": "",
-      "ms": 192,
+      "ms": 233,
       "error": "NoNameservers: All nameservers failed to answer the query cloudnproxy.n.shifen.com. IN A: Server Do53:122.112.208.1@53 answered REFUSED"
     },
     {
@@ -1071,7 +1071,7 @@
         "36.155.169.188"
       ],
       "cname": "cloudnproxy.n.shifen.com.",
-      "ms": 628,
+      "ms": 1749,
       "error": ""
     },
     {
@@ -1082,7 +1082,7 @@
         "110.242.70.69"
       ],
       "cname": "cloudnproxy.n.shifen.com.",
-      "ms": 211,
+      "ms": 246,
       "error": ""
     },
     {
@@ -1105,7 +1105,7 @@
         "36.155.169.188"
       ],
       "cname": "cloudnproxy.n.shifen.com.",
-      "ms": 1326,
+      "ms": 281,
       "error": ""
     },
     {
@@ -1128,7 +1128,7 @@
         "36.155.169.188"
       ],
       "cname": "cloudnproxy.n.shifen.com.",
-      "ms": 289,
+      "ms": 317,
       "error": ""
     },
     {
@@ -1151,7 +1151,7 @@
         "36.155.169.188"
       ],
       "cname": "cloudnproxy.n.shifen.com.",
-      "ms": 307,
+      "ms": 636,
       "error": ""
     },
     {
@@ -1174,7 +1174,7 @@
         "36.155.169.188"
       ],
       "cname": "cloudnproxy.n.shifen.com.",
-      "ms": 210,
+      "ms": 256,
       "error": ""
     },
     {
@@ -1197,7 +1197,7 @@
         "36.155.169.188"
       ],
       "cname": "cloudnproxy.n.shifen.com.",
-      "ms": 207,
+      "ms": 268,
       "error": ""
     },
     {
@@ -1216,7 +1216,7 @@
         "36.155.169.188"
       ],
       "cname": "cloudnproxy.n.shifen.com.",
-      "ms": 199,
+      "ms": 234,
       "error": ""
     },
     {
@@ -1247,7 +1247,7 @@
         "36.155.169.188"
       ],
       "cname": "cloudnproxy.n.shifen.com.",
-      "ms": 1724,
+      "ms": 289,
       "error": ""
     },
     {
@@ -1270,7 +1270,7 @@
         "36.155.169.188"
       ],
       "cname": "cloudnproxy.n.shifen.com.",
-      "ms": 182,
+      "ms": 229,
       "error": ""
     },
     {
@@ -1294,7 +1294,7 @@
       "ok": false,
       "ips": [],
       "cname": "",
-      "ms": 3101,
+      "ms": 3103,
       "error": "超时"
     },
     {
@@ -1326,7 +1326,7 @@
       "ok": false,
       "ips": [],
       "cname": "",
-      "ms": 3103,
+      "ms": 3102,
       "error": "超时"
     },
     {
@@ -1334,7 +1334,7 @@
       "ok": false,
       "ips": [],
       "cname": "",
-      "ms": 3102,
+      "ms": 3103,
       "error": "超时"
     },
     {
@@ -1353,7 +1353,7 @@
         "180.101.50.249"
       ],
       "cname": "cloudnproxy.n.shifen.com.",
-      "ms": 236,
+      "ms": 245,
       "error": ""
     },
     {
@@ -1361,7 +1361,7 @@
       "ok": false,
       "ips": [],
       "cname": "",
-      "ms": 3104,
+      "ms": 3103,
       "error": "超时"
     },
     {
@@ -1403,7 +1403,7 @@
         "14.215.182.75"
       ],
       "cname": "cloudnproxy.n.shifen.com.",
-      "ms": 211,
+      "ms": 262,
       "error": ""
     },
     {
@@ -1411,7 +1411,7 @@
       "ok": false,
       "ips": [],
       "cname": "",
-      "ms": 3101,
+      "ms": 3104,
       "error": "超时"
     },
     {
@@ -1419,7 +1419,7 @@
       "ok": false,
       "ips": [],
       "cname": "",
-      "ms": 3103,
+      "ms": 3101,
       "error": "超时"
     },
     {
@@ -1427,7 +1427,7 @@
       "ok": false,
       "ips": [],
       "cname": "",
-      "ms": 3102,
+      "ms": 3103,
       "error": "超时"
     },
     {
@@ -1435,7 +1435,7 @@
       "ok": false,
       "ips": [],
       "cname": "",
-      "ms": 3103,
+      "ms": 3104,
       "error": "超时"
     },
     {
@@ -1443,7 +1443,7 @@
       "ok": false,
       "ips": [],
       "cname": "",
-      "ms": 158,
+      "ms": 205,
       "error": "NoNameservers: All nameservers failed to answer the query cloudnproxy.n.shifen.com. IN A: Server Do53:203.142.100.18@53 answered REFUSED"
     },
     {
@@ -1474,7 +1474,7 @@
         "36.155.169.188"
       ],
       "cname": "cloudnproxy.n.shifen.com.",
-      "ms": 180,
+      "ms": 255,
       "error": ""
     },
     {
@@ -1514,7 +1514,7 @@
       "ok": false,
       "ips": [],
       "cname": "",
-      "ms": 3102,
+      "ms": 3103,
       "error": "超时"
     },
     {
@@ -1522,7 +1522,7 @@
       "ok": false,
       "ips": [],
       "cname": "",
-      "ms": 3102,
+      "ms": 3104,
       "error": "超时"
     },
     {
@@ -1554,7 +1554,7 @@
       "ok": false,
       "ips": [],
       "cname": "",
-      "ms": 3102,
+      "ms": 3103,
       "error": "超时"
     },
     {
@@ -1562,7 +1562,7 @@
       "ok": false,
       "ips": [],
       "cname": "",
-      "ms": 3103,
+      "ms": 3100,
       "error": "超时"
     },
     {
@@ -1570,7 +1570,7 @@
       "ok": false,
       "ips": [],
       "cname": "",
-      "ms": 192,
+      "ms": 230,
       "error": "NoNameservers: All nameservers failed to answer the query cloudnproxy.n.shifen.com. IN A: Server Do53:211.137.82.4@53 answered REFUSED"
     },
     {
@@ -1578,7 +1578,7 @@
       "ok": false,
       "ips": [],
       "cname": "",
-      "ms": 3103,
+      "ms": 3104,
       "error": "超时"
     },
     {
@@ -1594,7 +1594,7 @@
       "ok": false,
       "ips": [],
       "cname": "",
-      "ms": 3102,
+      "ms": 3104,
       "error": "超时"
     },
     {
@@ -1610,7 +1610,7 @@
       "ok": false,
       "ips": [],
       "cname": "",
-      "ms": 3102,
+      "ms": 3103,
       "error": "超时"
     },
     {
@@ -1618,7 +1618,7 @@
       "ok": false,
       "ips": [],
       "cname": "",
-      "ms": 3101,
+      "ms": 3103,
       "error": "超时"
     },
     {
@@ -1634,7 +1634,7 @@
       "ok": false,
       "ips": [],
       "cname": "",
-      "ms": 3102,
+      "ms": 3103,
       "error": "超时"
     },
     {
@@ -1650,7 +1650,7 @@
       "ok": false,
       "ips": [],
       "cname": "",
-      "ms": 3103,
+      "ms": 3102,
       "error": "超时"
     },
     {
@@ -1658,7 +1658,7 @@
       "ok": false,
       "ips": [],
       "cname": "",
-      "ms": 3103,
+      "ms": 3102,
       "error": "超时"
     },
     {
@@ -1666,7 +1666,7 @@
       "ok": false,
       "ips": [],
       "cname": "",
-      "ms": 3103,
+      "ms": 3102,
       "error": "超时"
     },
     {
@@ -1690,7 +1690,7 @@
       "ok": false,
       "ips": [],
       "cname": "",
-      "ms": 3103,
+      "ms": 3102,
       "error": "超时"
     },
     {
@@ -1721,7 +1721,7 @@
         "36.155.169.188"
       ],
       "cname": "cloudnproxy.n.shifen.com.",
-      "ms": 285,
+      "ms": 237,
       "error": ""
     },
     {
@@ -1729,7 +1729,7 @@
       "ok": false,
       "ips": [],
       "cname": "",
-      "ms": 3103,
+      "ms": 3102,
       "error": "超时"
     },
     {
@@ -1737,7 +1737,7 @@
       "ok": false,
       "ips": [],
       "cname": "",
-      "ms": 3103,
+      "ms": 3102,
       "error": "超时"
     },
     {
@@ -1769,7 +1769,7 @@
       "ok": false,
       "ips": [],
       "cname": "",
-      "ms": 3104,
+      "ms": 3103,
       "error": "超时"
     },
     {
@@ -1785,7 +1785,7 @@
       "ok": false,
       "ips": [],
       "cname": "",
-      "ms": 3103,
+      "ms": 3102,
       "error": "超时"
     },
     {
@@ -1793,7 +1793,7 @@
       "ok": false,
       "ips": [],
       "cname": "",
-      "ms": 3102,
+      "ms": 3103,
       "error": "超时"
     },
     {
@@ -1801,7 +1801,7 @@
       "ok": false,
       "ips": [],
       "cname": "",
-      "ms": 3100,
+      "ms": 3103,
       "error": "超时"
     },
     {
@@ -1809,7 +1809,7 @@
       "ok": false,
       "ips": [],
       "cname": "",
-      "ms": 3103,
+      "ms": 3104,
       "error": "超时"
     },
     {
@@ -1817,7 +1817,7 @@
       "ok": false,
       "ips": [],
       "cname": "",
-      "ms": 3103,
+      "ms": 3104,
       "error": "超时"
     },
     {
@@ -1841,7 +1841,7 @@
       "ok": false,
       "ips": [],
       "cname": "",
-      "ms": 3103,
+      "ms": 3102,
       "error": "超时"
     },
     {
@@ -1888,7 +1888,7 @@
         "36.155.169.188"
       ],
       "cname": "cloudnproxy.n.shifen.com.",
-      "ms": 366,
+      "ms": 243,
       "error": ""
     },
     {
@@ -1896,7 +1896,7 @@
       "ok": false,
       "ips": [],
       "cname": "",
-      "ms": 3102,
+      "ms": 3103,
       "error": "超时"
     },
     {
@@ -1904,7 +1904,7 @@
       "ok": false,
       "ips": [],
       "cname": "",
-      "ms": 3102,
+      "ms": 3103,
       "error": "超时"
     },
     {
@@ -1920,7 +1920,7 @@
       "ok": false,
       "ips": [],
       "cname": "",
-      "ms": 3102,
+      "ms": 3101,
       "error": "超时"
     },
     {
@@ -1928,7 +1928,7 @@
       "ok": false,
       "ips": [],
       "cname": "",
-      "ms": 3103,
+      "ms": 3102,
       "error": "超时"
     },
     {
@@ -1952,7 +1952,7 @@
       "ok": false,
       "ips": [],
       "cname": "",
-      "ms": 3102,
+      "ms": 3103,
       "error": "超时"
     },
     {
@@ -1968,7 +1968,7 @@
       "ok": false,
       "ips": [],
       "cname": "",
-      "ms": 3103,
+      "ms": 3102,
       "error": "超时"
     },
     {
@@ -1984,7 +1984,7 @@
       "ok": false,
       "ips": [],
       "cname": "",
-      "ms": 3102,
+      "ms": 3104,
       "error": "超时"
     },
     {
@@ -2000,7 +2000,7 @@
       "ok": false,
       "ips": [],
       "cname": "",
-      "ms": 3102,
+      "ms": 3103,
       "error": "超时"
     },
     {
@@ -2016,7 +2016,7 @@
       "ok": false,
       "ips": [],
       "cname": "",
-      "ms": 3103,
+      "ms": 3102,
       "error": "超时"
     },
     {
@@ -2055,7 +2055,7 @@
         "36.155.169.188"
       ],
       "cname": "cloudnproxy.n.shifen.com.",
-      "ms": 278,
+      "ms": 260,
       "error": ""
     },
     {
@@ -2078,7 +2078,7 @@
         "36.155.169.188"
       ],
       "cname": "cloudnproxy.n.shifen.com.",
-      "ms": 189,
+      "ms": 263,
       "error": ""
     },
     {
@@ -2102,7 +2102,7 @@
       "ok": false,
       "ips": [],
       "cname": "",
-      "ms": 3102,
+      "ms": 3103,
       "error": "超时"
     },
     {
@@ -2129,7 +2129,7 @@
         "180.101.50.249"
       ],
       "cname": "cloudnproxy.n.shifen.com.",
-      "ms": 205,
+      "ms": 236,
       "error": ""
     },
     {
@@ -2137,7 +2137,7 @@
       "ok": false,
       "ips": [],
       "cname": "",
-      "ms": 3103,
+      "ms": 3102,
       "error": "超时"
     },
     {
@@ -2160,7 +2160,7 @@
         "36.155.169.188"
       ],
       "cname": "cloudnproxy.n.shifen.com.",
-      "ms": 185,
+      "ms": 232,
       "error": ""
     },
     {
@@ -2183,7 +2183,7 @@
         "36.155.169.188"
       ],
       "cname": "cloudnproxy.n.shifen.com.",
-      "ms": 200,
+      "ms": 234,
       "error": ""
     },
     {
@@ -2206,7 +2206,7 @@
         "36.155.169.188"
       ],
       "cname": "cloudnproxy.n.shifen.com.",
-      "ms": 196,
+      "ms": 219,
       "error": ""
     }
   ]
