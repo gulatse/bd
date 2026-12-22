@@ -1,13 +1,13 @@
 # cloudnproxy.n.shifen.com 节点清单
 
-- 生成时间: 2026-12-22 08:52:42 UTC+08:00
-- DNS 服务器: 26/125 可用
+- 生成时间: 2026-12-22 22:26:31 UTC+08:00
+- DNS 服务器: 25/125 可用
 - 唯一 A 记录: 14 条
 - 按地区+运营商归并后节点: 9 个（探测可用 9 个）
 
 | # | 地区 | 运营商 | 节点 IP | 存活 | ASN | 同组其他 IP | 解析来源 DNS |
 |---|------|--------|---------|------|-----|--------------|--------------|
-| 1 | 河北省 承德市 | China Unicom Hebei Province Network | `110.242.70.68` | ✅ | AS4837 CHINA UNICOM China169 Backbone | 110.242.70.69 | CloudflareDNS (1.1.1.1)<br>cnnicDNS (1.2.4.8)<br>中国台湾 DNS (101.101.101.101)<br>…等 24 个 |
+| 1 | 河北省 承德市 | China Unicom Hebei Province Network | `110.242.70.68` | ✅ | AS4837 CHINA UNICOM China169 Backbone | 110.242.70.69 | CloudflareDNS (1.1.1.1)<br>cnnicDNS (1.2.4.8)<br>中国台湾 DNS (101.101.101.101)<br>…等 23 个 |
 | 2 | 广东 广州市 | Chinanet (Chinanet GD) | `14.215.182.75` | ✅ | AS4134 CHINANET BACKBONE | - | CloudflareDNS (1.1.1.1)<br>中国台湾 DNS (101.101.101.101)<br>电信/移动/铁通 (101.226.4.6)<br>…等 23 个 |
 | 3 | 江苏 南京 | China Unicom Jiangsu Province Network | `153.3.237.117` | ✅ | AS4837 CHINA UNICOM China169 Backbone | - | CloudflareDNS (1.1.1.1)<br>中国台湾 DNS (101.101.101.101)<br>电信/移动/铁通 (101.226.4.6)<br>…等 22 个 |
 | 4 | 江苏 苏州市 | China Unicom Jiangsu Province Network | `157.0.146.158` | ✅ | AS140717 UNICOM JiangSu Suzhou IDC network | - | CloudflareDNS (1.1.1.1)<br>中国台湾 DNS (101.101.101.101)<br>电信/移动/铁通 (101.226.4.6)<br>…等 22 个 |
