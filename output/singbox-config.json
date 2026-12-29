@@ -38,7 +38,7 @@
   "outbounds": [
     {
       "type": "http",
-      "tag": "baidu-河北省-承德市-China-Unicom-Hebei-Province-Network",
+      "tag": "baidu-河北省-保定-CHINA-UNICOM-China169-Backbone",
       "server": "110.242.70.68",
       "server_port": 443,
       "headers": {
@@ -55,7 +55,7 @@
     },
     {
       "type": "http",
-      "tag": "baidu-广东-广州市-Chinanet-Chinanet-GD",
+      "tag": "baidu-广东省-广州-No-31-Jin-rong-Street",
       "server": "14.215.182.75",
       "server_port": 443,
       "headers": {
@@ -72,7 +72,7 @@
     },
     {
       "type": "http",
-      "tag": "baidu-江苏-南京-China-Unicom-Jiangsu-Province-Network",
+      "tag": "baidu-江苏省-南京-CHINA-UNICOM-China169-Backbone",
       "server": "153.3.237.117",
       "server_port": 443,
       "headers": {
@@ -89,7 +89,7 @@
     },
     {
       "type": "http",
-      "tag": "baidu-江苏-苏州市-China-Unicom-Jiangsu-Province-Network",
+      "tag": "baidu-江苏省-苏州-China-Unicom",
       "server": "157.0.146.158",
       "server_port": 443,
       "headers": {
@@ -106,7 +106,7 @@
     },
     {
       "type": "http",
-      "tag": "baidu-广东-广州市-China-Unicom-CHINA169-Guangdong-Network",
+      "tag": "baidu-广东省-广州-China-Unicom-Guangdong-IP-network",
       "server": "163.177.17.189",
       "server_port": 443,
       "headers": {
@@ -123,7 +123,7 @@
     },
     {
       "type": "http",
-      "tag": "baidu-江苏-南京-China-Telecom-Chinanet-JS",
+      "tag": "baidu-江苏省-南京-China-Telecom",
       "server": "180.101.50.208",
       "server_port": 443,
       "headers": {
@@ -140,7 +140,7 @@
     },
     {
       "type": "http",
-      "tag": "baidu-广东-广州市-China-Mobile-communications-corporation-China-M",
+      "tag": "baidu-广东省-广州-China-Mobile-Communications-Corporation-China-M",
       "server": "183.240.98.84",
       "server_port": 443,
       "headers": {
@@ -174,7 +174,7 @@
     },
     {
       "type": "http",
-      "tag": "baidu-江苏-南京-China-Mobile-Communications-Corporation-China-Mo",
+      "tag": "baidu-江苏省-南京-China-Mobile-Communications-Corporation-China-M",
       "server": "36.155.169.188",
       "server_port": 443,
       "headers": {
@@ -193,17 +193,17 @@
       "type": "selector",
       "tag": "proxy",
       "outbounds": [
-        "baidu-河北省-承德市-China-Unicom-Hebei-Province-Network",
-        "baidu-广东-广州市-Chinanet-Chinanet-GD",
-        "baidu-江苏-南京-China-Unicom-Jiangsu-Province-Network",
-        "baidu-江苏-苏州市-China-Unicom-Jiangsu-Province-Network",
-        "baidu-广东-广州市-China-Unicom-CHINA169-Guangdong-Network",
-        "baidu-江苏-南京-China-Telecom-Chinanet-JS",
-        "baidu-广东-广州市-China-Mobile-communications-corporation-China-M",
+        "baidu-河北省-保定-CHINA-UNICOM-China169-Backbone",
+        "baidu-广东省-广州-No-31-Jin-rong-Street",
+        "baidu-江苏省-南京-CHINA-UNICOM-China169-Backbone",
+        "baidu-江苏省-苏州-China-Unicom",
+        "baidu-广东省-广州-China-Unicom-Guangdong-IP-network",
+        "baidu-江苏省-南京-China-Telecom",
+        "baidu-广东省-广州-China-Mobile-Communications-Corporation-China-M",
         "baidu-北京市-北京-IDC-China-Telecommunications-Corporation",
-        "baidu-江苏-南京-China-Mobile-Communications-Corporation-China-Mo"
+        "baidu-江苏省-南京-China-Mobile-Communications-Corporation-China-M"
       ],
-      "default": "baidu-河北省-承德市-China-Unicom-Hebei-Province-Network"
+      "default": "baidu-河北省-保定-CHINA-UNICOM-China169-Backbone"
     },
     {
       "type": "direct",
